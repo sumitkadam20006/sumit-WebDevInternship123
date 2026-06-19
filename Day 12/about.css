@@ -1,0 +1,95 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:#f8fafc;
+    color:#3283d5;
+}
+header{
+    background:#649af1;
+    color:white;
+    padding:20px;
+}
+header h1{
+    text-align:center;
+    margin-bottom:15px;
+}
+.navbar{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+.navbar a{
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+}
+.navbar a:hover{
+    background:#801ce3;
+    border-radius:5px;
+}
+.about-banner{
+    background:url("../images/about-banner.jpg") center/cover;
+    height:300px;
+    color:white;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    background-color:#334155;
+}
+.section{
+    padding:50px 8%;
+}
+.mission-vision{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:20px;
+}
+.box{
+    background:white;
+    width:350px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+}
+.team-container{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+.team-card{
+    width:280px;
+    background:white;
+    text-align:center;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+}
+.team-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+}
+.team-card h3{
+    margin-top:10px;
+}
+ul{
+    margin-left:25px;
+}
+footer{
+    background:#1e293b;
+    color:rgb(243, 11, 11);
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
