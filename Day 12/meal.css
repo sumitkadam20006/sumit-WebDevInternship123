@@ -1,0 +1,134 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f2f5f8;
+    color:#333;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+    padding:20px;
+}
+
+header h1{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.navbar{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.navbar a{
+    color:rgb(215, 20, 20);
+    text-decoration:none;
+    padding:10px 15px;
+}
+
+.navbar a:hover{
+    background:#f2f25e;
+    border-radius:5px;
+}
+
+.banner{
+    height:300;
+    background:url("../images/meal-banner.jpg") center/cover;
+    color:rgb(244, 91, 114);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.section{
+    padding:50px 8%;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.meal-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.meal-card{
+    width:320px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 3px 10px rgba(0,0,0,.15);
+    transition:0.3s;
+}
+
+.meal-card:hover{
+    transform:translateY(-8px);
+}
+
+.meal-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+}
+
+.meal-card h3{
+    color:#22c55e;
+    padding:15px;
+}
+
+.meal-card ul{
+    padding:0 25px 20px;
+}
+
+.meal-card li{
+    margin-bottom:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th,
+table td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+table th{
+    background:#22c55e;
+    color:white;
+}
+
+ol{
+    max-width:700px;
+    margin:auto;
+}
+
+ol li{
+    margin-bottom:10px;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
