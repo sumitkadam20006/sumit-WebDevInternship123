@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+     background: linear-gradient(135deg, #b5c6e0, #ebf4f5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.todo {
+    width: 400px;
+    background: linear-gradient(135deg, #b57bee, #392d69);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.subtitle {
+    text-align: center;
+    color: rgb(125, 239, 97);
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+form {
+    display: flex;
+    gap: 10px;
+}
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: #0056b3;
+}
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+#task-list {
+    list-style: none;
+}
+#task-list li {
+    padding: 10px;
+    margin-bottom: 8px;
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.empty-state {
+    text-align: center;
+    color: rgb(4, 238, 176);
+    margin-top: 15px;
+}

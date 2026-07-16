@@ -1,0 +1,169 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#4f8cff,#2563eb,#1e3a8a);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+}
+
+/* Heading */
+
+h1{
+    text-align:center;
+    color:#fff;
+    margin-bottom:30px;
+    font-size:38px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+/* Form Card */
+
+.form-container{
+    width:100%;
+    max-width:500px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+    animation:fadeUp .6s ease;
+}
+
+/* Animation */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Labels */
+
+.form-group{
+    margin-bottom:20px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-size:15px;
+    font-weight:600;
+    color:#fff;
+}
+
+/* Inputs */
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width:100%;
+    padding:13px 15px;
+    border:2px solid transparent;
+    border-radius:12px;
+    background:#fff;
+    font-size:15px;
+    outline:none;
+    transition:.3s;
+}
+
+.form-group textarea{
+    resize:none;
+    height:110px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    border-color:#60a5fa;
+    box-shadow:0 0 0 4px rgba(96,165,250,.25);
+}
+
+/* Radio */
+
+.radio-group{
+    display:flex;
+    gap:25px;
+    margin-top:8px;
+}
+
+.radio-group label{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:#fff;
+    cursor:pointer;
+    font-weight:500;
+}
+
+.radio-group input{
+    accent-color:#2563eb;
+}
+
+/* Button */
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    color:#fff;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+    margin-top:10px;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(37,99,235,.4);
+}
+
+button:active{
+    transform:scale(.98);
+}
+
+/* Placeholder */
+
+::placeholder{
+    color:#9ca3af;
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+    h1{
+        font-size:28px;
+    }
+
+    .form-container{
+        padding:25px;
+    }
+
+    .radio-group{
+        flex-direction:column;
+        gap:10px;
+    }
+
+}

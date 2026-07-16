@@ -1,0 +1,67 @@
+// A1
+// Synchronous code executes one task at a time in order.
+// Asynchronous code allows other tasks to run while waiting for long operations.
+//
+// Swiggy Example:
+// Synchronous:
+// Order Food -> Wait 30 mins -> Then watch YouTube.
+//
+// Asynchronous:
+// Order Food -> Watch YouTube while waiting -> Receive food when it arrives.
+
+// A2
+// A Promise has 3 states:
+//
+// 1. Pending
+// 2. Fulfilled
+// 3. Rejected
+//
+// A Promise CANNOT go from Fulfilled or Rejected back to Pending.
+// Once settled, its state never changes.
+
+// A3
+// async/await is syntax sugar built on top of Promises.
+//
+// async functions always return a Promise.
+// await pauses execution until the Promise resolves or rejects.
+// Internally it still uses Promise.then().
+
+// A4
+// Use Promise.all() when multiple independent tasks can run together.
+//
+// Example:
+// While opening a student dashboard:
+// Fetch Student Details
+// Fetch Marks
+// Fetch Attendance
+//
+// All three APIs can run in parallel using Promise.all()
+// which makes the application faster.
+
+// A5
+// Promise.all()
+// - Waits for all Promises.
+// - Rejects immediately if any Promise fails.
+//
+// Promise.allSettled()
+// - Waits for every Promise.
+// - Returns both fulfilled and rejected results.
+// - Never rejects because of one failed Promise.
+
+// C2
+
+// Promise.then() callbacks are placed in the Microtask Queue.
+// setTimeout() callbacks are placed in the Callback (Macrotask) Queue.
+//
+// The JavaScript Event Loop always executes all Microtasks
+// before executing Macrotasks.
+//
+// Therefore:
+//
+// Promise.resolve().then(() => console.log("Promise"));
+// setTimeout(() => console.log("Timeout"), 0);
+//
+// Output:
+//
+// Promise
+// Timeout

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="todo">
+        <h1>TO DO LIST</h1>
+
+        <p class="subtitle">
+            Complete, delete and add your tasks. Tasks are saved automatically in Local Storage.
+        </p>
+
+        <form id="todo-form">
+            <input
+                type="text"
+                id="task-input"
+                placeholder="What do you need to do?"
+                autocomplete="off"
+            >
+            <button type="submit">Add Task</button>
+        </form>
+
+        <div class="toolbar">
+            <span id="task-counter">0 Tasks Remaining</span>
+            <button id="clear-completed-btn" type="button">
+                Clear Completed
+            </button>
+        </div>
+
+        <ul id="task-list"></ul>
+
+        <p id="empty-state" class="empty-state">
+            No tasks yet. Add one above!
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

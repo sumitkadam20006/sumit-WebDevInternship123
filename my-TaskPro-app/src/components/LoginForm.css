@@ -1,0 +1,30 @@
+.login{
+width:350px;
+margin:auto;
+padding:30px;
+background:white;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.2);
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.login input{
+padding:12px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.login button{
+padding:12px;
+background:#4f46e5;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.login p{
+color:red;
+}
